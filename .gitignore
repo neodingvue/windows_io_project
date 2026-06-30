@@ -1,0 +1,44 @@
+# Build outputs
+build/
+cmake-build-*/
+dist/
+out/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Generated test data
+os_io_project/data/
+data/
+
+# Unused root-level CLion starter file
+/main.c
+
+# Generated archives and packaged copies
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Word temporary files
+~$*.docx
+
+# Old report drafts
+os_io_project/实验.docx
+os_io_project/实验(1).docx
+os_io_project/实验(2).docx
+os_io_project/实验(3).docx
+os_io_project/实验(4).docx
+os_io_project/实验(5).docx
+
+# Native binaries and object files
+*.o
+*.obj
+*.exe
+*.dll
+*.dylib
+*.so
+*.a
+*.out
