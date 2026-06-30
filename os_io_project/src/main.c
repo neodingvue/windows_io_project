@@ -50,13 +50,15 @@ static void wait_for_enter(void) {
 static void print_menu(void) {
     print_separator();
     printf("基于 C 语言的 macOS 文件 I/O 模型对比与磁盘调度算法模拟\n");
+    printf("I/O 模型：同步阻塞 I/O / mmap 内存映射 I/O / POSIX AIO 异步 I/O\n");
+    printf("磁盘调度：FCFS / SSTF / SCAN / C-SCAN / LOOK / C-LOOK\n");
     print_separator();
     printf("1. 生成测试文件\n");
-    printf("2. 运行同步 I/O 测试\n");
-    printf("3. 运行 mmap I/O 测试\n");
-    printf("4. 运行 POSIX AIO 测试\n");
+    printf("2. 运行同步 I/O 测试（open + read + close）\n");
+    printf("3. 运行 mmap I/O 测试（mmap + 缺页加载）\n");
+    printf("4. 运行 POSIX AIO 测试（aio_read + aio_error + aio_return）\n");
     printf("5. 运行三种 I/O 模型完整对比\n");
-    printf("6. 运行磁盘调度算法模拟\n");
+    printf("6. 运行磁盘调度算法模拟（FCFS/SSTF/SCAN/C-SCAN/LOOK/C-LOOK）\n");
     printf("7. 退出\n");
     printf("请选择：");
 }
